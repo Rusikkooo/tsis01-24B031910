@@ -1,17 +1,23 @@
 {
-  "student_id": "",
-  "full_name": "",
-  "group": "",
-  "site_url": "https://",
-  "repo_url": "https://github.com/",
+  "student_id": "24B031910",
+  "full_name": "Myrzabayev Ruslan",
+  "group": "Tue, 13 - 16",
+  "site_url": "https://ruslan-tsis.infinityfree.me",
+  "repo_url": "https://github.com/Rusikkooo/tsis01-24B031910",
   "release_tag": "v1.0",
-  "vibe_platform": "",
-  "vibe_project_url": "",
+  "vibe_platform": "Claude Code",
+  "vibe_project_url": "https://claude.ai/code/session_01EMkRPfWLXhTE8zniy24nsv",
   "languages": [
     "kk",
     "ru",
     "en"
   ],
   "has_auth": false,
-  "known_limitations": []
+  "known_limitations": [
+    "Tested only in Chromium (no Firefox or Safari run)",
+    "No security headers on the free hosting",
+    "English texts were not checked by a native speaker",
+    "Projects have no screenshots or links",
+    "Free host shows a short bot-check page on the first visit"
+  ]
 }

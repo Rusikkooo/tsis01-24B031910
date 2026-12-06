@@ -1,0 +1,15 @@
+T01 PASS 12 page/lang combos: 200 OK and exactly one h1
+T02 PASS click then next page, html lang: [('kk', 'kk', 'kk'), ('ru', 'ru', 'ru'), ('en', 'en', 'en')]
+T03 PASS lang=xx -> ru; script payload -> ru, payload reflected: False
+T04 PASS counts kk/ru/en/menu per lang: [[1, 1, 1, 1], [1, 1, 1, 1], [1, 1, 1, 1]]
+T05 PASS all 8 data-section markers present once in every language
+T06 PASS charset, viewport, non-empty title on 12 combos
+T07 PASS every <img> has alt (decorative ones marked)
+T08 PASS scrollWidth <= clientWidth at 375 px on 12 combos
+T09 PASS aria-expanded false -> true, link visible True, after Escape false
+T10 PASS default light, after click dark, after reload dark
+T11 PASS hosts contacted: ['127.0.0.1:8099']
+T12 PASS document.fonts.check for Kazakh letters: True
+T13 PASS no phone or e-mail pattern in rendered text of 12 combos
+T14 PASS github rel=noopener noreferrer, href=https://github.com/Rusikkooo, first Tab focus: skip
+T15 PASS aria-current links on projects page: 1

@@ -1,0 +1,17 @@
+sequenceDiagram
+    actor V as Visitor
+    participant B as Browser
+    participant P as PHP page (index.php)
+    participant L as includes/lang.php
+    participant T as lang/kk.php ru.php en.php
+    V->>B: clicks the KK button
+    B->>P: GET /index.php?lang=kk
+    P->>L: require lang.php
+    L->>L: check lang against whitelist kk ru en
+    L-->>B: Set-Cookie lang=kk (1 year, SameSite=Lax, Secure on HTTPS)
+    L->>T: load texts of the chosen language
+    T-->>P: array of texts
+    P-->>B: HTML with html lang="kk"
+    V->>B: opens Projects
+    B->>P: GET /projects.php?lang=kk
+    P-->>B: HTML in Kazakh

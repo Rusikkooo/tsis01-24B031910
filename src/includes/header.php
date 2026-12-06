@@ -24,7 +24,7 @@ $pages = ['index', 'education', 'projects', 'contact'];
   <a class="skip" href="#main"><?= t('skip') ?></a>
   <header class="top">
     <a class="brand" href="<?= url('index.php') ?>">
-      <img src="assets/img/avatar.jpg" width="40" height="40" alt="">
+      <img src="assets/img/avatar.jpg" width="40" height="40" alt="<?= t('name') ?>">
       <span><?= t('name') ?></span>
     </a>
 

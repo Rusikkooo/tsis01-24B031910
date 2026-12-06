@@ -1,1 +1,51 @@
 id,type,parent,text,priority,iteration
+FR-01,FR,,The site has four pages (Home, Education, Projects, Contact) reachable from the main menu,must,1
+FR-02,FR,,The visitor can switch between Kazakh (kk) Russian (ru) and English (en) with three buttons,must,1
+FR-03,FR,,The html lang attribute and all texts follow the selected language,must,1
+FR-04,FR,,The chosen language is remembered in a cookie and used on the other pages,must,1
+FR-05,FR,,Every page contains the required sections marked with data-section (intro plans education subjects projects activities contact privacy),must,1
+FR-06,FR,,The home page introduces the owner (name university major) and shows his study plans and skills,must,1
+FR-07,FR,,The Education page shows university school and subjects without grades,must,1
+FR-08,FR,,The Projects page lists four study projects and the boxing activity,must,2
+FR-09,FR,,The Contact page offers only a GitHub link and explains what personal data is not published,must,2
+FR-10,FR,,The visitor can switch between light and dark theme and the choice is remembered,should,2
+NFR-01,NFR,,The site and all assets are served over HTTPS only,must,2
+NFR-02,NFR,,No horizontal scrolling at 375 px width on any page in any language,must,1
+NFR-03,NFR,,Every page has meta charset meta viewport and a non-empty title,must,1
+NFR-04,NFR,,Every image has an alt text,must,1
+NFR-05,NFR,,No third-party requests: fonts and icons are served from the same site,must,2
+NFR-06,NFR,,Code and text folders (includes and lang) are not downloadable from outside,must,2
+NFR-07,NFR,,The site works with a keyboard: skip link visible focus and aria-current in the menu,should,2
+NFR-08,NFR,,All Kazakh letters render in the site font,must,1
+NFR-09,NFR,,Animations are switched off when the visitor prefers reduced motion,should,2
+US-01,US,,As a visitor I want to read the site in my language so that I understand it,must,1
+AC-01.1,AC,US-01,Every page shows three language buttons with data-testid lang-kk lang-ru lang-en and a menu button with data-testid menu,must,1
+AC-01.2,AC,US-01,After clicking a language button the html lang changes and the choice stays on the next page,must,1
+AC-01.3,AC,US-01,An unknown lang value falls back to Russian and is never printed back into the page,must,1
+US-02,US,,As a visitor I want to see quickly who Ruslan is and where I can find the rest,must,1
+AC-02.1,AC,US-02,The home page has intro and plans sections,must,1
+AC-02.2,AC,US-02,A person who has never seen the site can say in 10 seconds who the owner is and what he studies,must,2
+AC-02.3,AC,US-02,All four pages open from the menu in all three languages with one h1 each,must,1
+US-03,US,,As a visitor I want to see the education and subjects of the owner,must,1
+AC-03.1,AC,US-03,The Education page has education and subjects sections,must,1
+AC-03.2,AC,US-03,No grades phone numbers or e-mail addresses appear on any page,must,1
+US-04,US,,As a visitor I want to see projects and activities,should,2
+AC-04.1,AC,US-04,The Projects page has projects and activities sections,must,2
+US-05,US,,As a visitor I want a safe way to contact the owner,must,2
+AC-05.1,AC,US-05,The Contact page has contact and privacy sections,must,2
+AC-05.2,AC,US-05,The privacy text states that phone address and e-mail are not published and none of them is on the site,must,2
+AC-05.3,AC,US-05,The GitHub link opens the owner profile with rel noopener noreferrer,must,2
+US-06,US,,As a phone user I want the site to fit my screen,must,1
+AC-06.1,AC,US-06,At 375 px width scrollWidth is not larger than clientWidth on every page and language,must,1
+AC-06.2,AC,US-06,The menu button opens and closes the menu and sets aria-expanded,must,1
+US-07,US,,As a visitor I want a dark theme,should,2
+AC-07.1,AC,US-07,The theme button switches light and dark and the choice stays after reload,should,2
+US-08,US,,As the owner I want the site published safely,must,2
+AC-08.1,AC,US-08,The public URL opens over HTTPS,must,2
+AC-08.2,AC,US-08,The folders includes and lang return 403 on the hosted site,must,2
+AC-08.3,AC,US-08,Pages load resources only from the own host,must,2
+US-09,US,,As a visitor with accessibility needs I want a readable and keyboard friendly site,should,2
+AC-09.1,AC,US-09,Every img has an alt attribute,must,1
+AC-09.2,AC,US-09,The first Tab stop is the skip link and the current menu item has aria-current,should,2
+AC-09.3,AC,US-09,Every page has meta charset meta viewport and a title in all languages,must,1
+AC-09.4,AC,US-09,Kazakh letters are covered by the local font,must,1

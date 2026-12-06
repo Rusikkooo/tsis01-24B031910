@@ -1,0 +1,31 @@
+flowchart LR
+    subgraph Browser
+        CSS[assets/css/style.css]
+        JS[assets/js/main.js<br/>theme, menu, hover circle]
+        LS[(localStorage<br/>theme)]
+        CK[(cookie<br/>lang)]
+    end
+    subgraph Server["InfinityFree (PHP 8, HTTPS)"]
+        IDX[index.php]
+        EDU[education.php]
+        PRJ[projects.php]
+        CNT[contact.php]
+        HDR[includes/header.php]
+        FTR[includes/footer.php]
+        LNG[includes/lang.php<br/>t and url helpers]
+        TX[lang/kk.php ru.php en.php]
+        HT[.htaccess<br/>403 for includes and lang]
+    end
+    IDX --> HDR
+    EDU --> HDR
+    PRJ --> HDR
+    CNT --> HDR
+    HDR --> LNG
+    LNG --> TX
+    IDX --> FTR
+    FTR --> JS
+    JS --> LS
+    LNG --> CK
+    HDR --> CSS
+    HT -. protects .-> LNG
+    HT -. protects .-> TX
