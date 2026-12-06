@@ -7,7 +7,13 @@ $skills = ['cplusplus' => 'C++', 'python' => 'Python', 'javascript' => 'JavaScri
 <section class="hero" data-section="intro" aria-labelledby="h-intro">
   <div class="hero-text">
     <h1 id="h-intro"><?= t('hero.title') ?></h1>
-    <p class="lead"><?= t('hero.sub') ?></p>
+    <div class="intro-card">
+      <p class="who"><?= t('name') ?></p>
+      <p class="meta"><?= t('hero.meta') ?></p>
+      <ul class="tags">
+        <li><?= t('tag1') ?></li><li><?= t('tag2') ?></li><li><?= t('tag3') ?></li>
+      </ul>
+    </div>
     <p><a class="btn btn-solid" href="<?= url('projects.php') ?>"><?= t('btn.projects') ?></a></p>
   </div>
   <img class="hero-photo" src="assets/img/ruslan.jpg" width="720" height="880" alt="<?= t('hero.alt') ?>">

@@ -33,7 +33,6 @@ return [
     'pl3.t' => 'English',
     'pl3.d' => 'Get above level A2–B1 so I can work in an international team.',
     'hero.title' => 'From data to working systems',
-    'hero.sub' => 'Ruslan Myrzabayev, KBTU, Information Systems, third year. Databases, mobile apps and data analysis.',
     'hero.alt' => 'Ruslan Myrzabayev smiling at a restaurant table',
     'h.skills' => 'Skills',
     'skills.text' => 'Languages and tools I learned while studying at KBTU.',
@@ -76,4 +75,8 @@ return [
     'privacy.p1' => 'This site shows only what I chose to publish: my name, photo, university, major, previous school, subjects, projects and hobbies.',
     'privacy.p2' => 'No phone number, address, e-mail, ID numbers, grades or documents are published. My teammates are not named.',
     'privacy.p3' => 'There is no login, no form and no analytics. Your language choice is kept in a cookie and the theme only in your browser. The host (InfinityFree) may set its own technical cookie to block bots.',
+    'hero.meta' => 'KBTU · Information Systems · third year',
+    'tag1' => 'Databases',
+    'tag2' => 'Mobile apps',
+    'tag3' => 'Data analysis',
 ];
