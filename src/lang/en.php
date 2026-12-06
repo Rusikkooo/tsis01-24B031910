@@ -71,4 +71,9 @@ return [
     's4.d' => 'Requirements, design, testing and AI-assisted coding. This website is an assignment of this course.',
     's5.t' => 'Fundamentals of Business for Information Systems',
     's5.d' => 'How companies work and where AI helps them. With my group I did a case analysis of a telecom company.',
+    'contact.text' => 'The easiest way to reach me is GitHub. I do not publish a phone number, home address or e-mail on this site.',
+    'contact.btn' => 'Open GitHub profile',
+    'privacy.p1' => 'This site shows only what I chose to publish: my name, photo, university, major, previous school, subjects, projects and hobbies.',
+    'privacy.p2' => 'No phone number, address, e-mail, ID numbers, grades or documents are published. My teammates are not named.',
+    'privacy.p3' => 'There is no login, no form and no analytics. Your language choice is kept in a cookie and the theme only in your browser. The host (InfinityFree) may set its own technical cookie to block bots.',
 ];
