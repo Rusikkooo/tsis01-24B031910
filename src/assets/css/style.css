@@ -36,7 +36,7 @@ h3 { font-size: clamp(1.5rem, 2.6vw, 2.25rem); }
 p { margin: 0 0 1rem; }
 a { color: var(--ink); }
 img { max-width: 100%; height: auto; display: block; }
-:focus-visible { outline: 3px solid #8FB0D3; outline-offset: 2px; }
+:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
 .muted { color: var(--muted); max-width: 60ch; }
 
 .skip { position: absolute; left: 1rem; top: -4rem; background: var(--ink); color: var(--on-ink); padding: .5rem 1rem; z-index: 20; }

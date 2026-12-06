@@ -22,3 +22,4 @@
 | R-08 | Build the whole first version before discussing it with me | rejected | I want to choose the options first; the first version was thrown away and the work restarted step by step | commit history, ai/exchange-01.md |
 | R-09 | Copy the Wix template 1:1 | rejected | Copyright and the rule that sites must be different; only the idea was kept (big title, running lines) | LICENSES.md, 03_design.md |
 | R-10 | Do not use the KBTU photos from the internet | accepted | I could not confirm their license | 02_content_privacy.md |
+| R-11 | Review before release: focus ring is too light (2.05:1 contrast) | accepted | WCAG asks 3:1 for the focus indicator; I checked the numbers myself with the formula | `src/assets/css/style.css` line 39; ai/exchange-06.md; 15 tests rerun |

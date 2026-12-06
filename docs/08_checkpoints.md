@@ -1,6 +1,6 @@
 # Supervision checkpoints
 
-I did not have formal checkpoints with the teacher during this work; I wrote down what I checked myself at each stage so the order of work is visible.
+I did not contact the teacher during this work, so there were no formal checkpoints with him; I wrote down what I checked myself at each stage so the order of work is visible.
 
 ## 01 Requirements
 
