@@ -1,5 +1,5 @@
 id,type,parent,text,priority,iteration
-FR-01,FR,,The site has four pages (Home, Education, Projects, Contact) reachable from the main menu,must,1
+FR-01,FR,,"The site has four pages (Home, Education, Projects, Contact) reachable from the main menu",must,1
 FR-02,FR,,The visitor can switch between Kazakh (kk) Russian (ru) and English (en) with three buttons,must,1
 FR-03,FR,,The html lang attribute and all texts follow the selected language,must,1
 FR-04,FR,,The chosen language is remembered in a cookie and used on the other pages,must,1
@@ -24,7 +24,7 @@ AC-01.2,AC,US-01,After clicking a language button the html lang changes and the 
 AC-01.3,AC,US-01,An unknown lang value falls back to Russian and is never printed back into the page,must,1
 US-02,US,,As a visitor I want to see quickly who Ruslan is and where I can find the rest,must,1
 AC-02.1,AC,US-02,The home page has intro and plans sections,must,1
-AC-02.2,AC,US-02,A person who has never seen the site can say in 10 seconds who the owner is and what he studies,must,2
+AC-02.2,AC,US-02,A person who has never seen the site can say after a short look who the owner is and what he studies,must,2
 AC-02.3,AC,US-02,All four pages open from the menu in all three languages with one h1 each,must,1
 US-03,US,,As a visitor I want to see the education and subjects of the owner,must,1
 AC-03.1,AC,US-03,The Education page has education and subjects sections,must,1
