@@ -141,3 +141,8 @@ main > section { padding: clamp(3rem, 7vw, 6rem) clamp(1rem, 3vw, 2.5rem); }
   .hero { grid-template-columns: 1fr; min-height: 0; }
   .rows li { grid-template-columns: 1fr; }
 }
+
+/* Numbered project rows: a real sequence, so the numbers carry meaning */
+.numbered { margin-top: 2.5rem; }
+.h3 { font-size: clamp(1.5rem, 2.6vw, 2.25rem); margin: 0; }
+.num { display: block; font-size: 1rem; letter-spacing: 0; font-weight: 600; color: var(--muted); margin-bottom: .5rem; }
