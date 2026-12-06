@@ -1,2 +1,4 @@
-Repository: https://github.com/
-Vibe platform project: https://
+Repository: https://github.com/Rusikkooo/tsis01-24B031910
+Release tag: v1.0
+Source code of the website: src/ (PHP 8, no database)
+Vibe platform project: https://claude.ai/code/session_01EMkRPfWLXhTE8zniy24nsv

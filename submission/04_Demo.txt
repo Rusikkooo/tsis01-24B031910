@@ -1,4 +1,11 @@
-URL: https://
+URL: https://ruslan-tsis.infinityfree.me
 Commit: v1.0
-Test credentials: see submission form / not required
+Test credentials: not required (the site has no login)
+Languages: kk, ru, en (buttons KK RU EN in the header; ?lang=kk, ?lang=ru, ?lang=en)
+Pages: index.php, education.php, projects.php, contact.php
+Note: the free host may show a short bot-check page on the very first visit; reload once.
 Known limitations:
+- Tested only in Chromium (no Firefox or Safari run)
+- No security headers on the free hosting
+- English texts were not checked by a native speaker
+- Projects have no screenshots or links

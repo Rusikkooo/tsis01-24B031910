@@ -4,6 +4,8 @@
 
 > так прочитай весь файл потом котоырй я тебе отправил / прочитай их всех/ потом здесь мы будем загружать some plagins which needed us(я буду тебе скинуть это здест и ты загружаешь) . потом ты мне задаешь вопросы и я тебе отвечу или мне предлагаешь варики я пикну варики и ты с этими же вариками работаешь дальше / понятно ?
 
+English translation (added by me for the reader; the original above is unchanged): "So read the whole file I sent you, read all of them. Then here we will load some plugins that we need (I will send them here and you load them). Then you ask me questions, or offer me options, I pick an option and you keep working with the same options. Understood?"
+
 The file I sent with it was the assignment text (TSIS #01). I also attached a list of plugins and the rules about `data-testid`, `data-section` and `html lang`.
 
 ## First output
