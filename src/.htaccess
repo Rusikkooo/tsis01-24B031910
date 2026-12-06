@@ -1,0 +1,2 @@
+# Block direct access to code and texts; only the four pages and assets are public.
+RedirectMatch 403 ^/(includes|lang)/
